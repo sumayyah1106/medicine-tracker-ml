@@ -1,0 +1,10 @@
+user_id,past_adherence,missed,time_of_day_afternoon,time_of_day_morning,time_of_day_night,day_type_weekday,day_type_weekend,medicine_type_antibiotic,medicine_type_chronic,medicine_type_supplement
+1,0.9,0,False,True,False,True,False,True,False,False
+1,0.5,1,False,False,True,True,False,False,False,True
+1,0.7,0,True,False,False,False,True,True,False,False
+2,0.6,1,False,True,False,True,False,False,True,False
+2,0.4,1,False,False,True,False,True,False,True,False
+2,0.8,0,True,False,False,False,True,False,False,True
+3,0.95,0,False,True,False,True,False,False,True,False
+3,0.7,0,False,False,True,True,False,True,False,False
+3,0.3,1,True,False,False,False,True,False,True,False
